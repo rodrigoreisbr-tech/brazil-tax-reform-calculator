@@ -43,3 +43,7 @@ The site and the rules documentation are in Portuguese, because the users are Br
 ## Disclaimer
 
 The simulation is informational and does not replace advice from a tax professional.
+
+---
+
+Built by [Rodrigo Reis](https://www.linkedin.com/in/rodrigoreisbr/) · More projects and case studies at [godatablue.com](https://www.godatablue.com/en/projects/).
